@@ -70,7 +70,7 @@ Tengo 19 años y vivo en Orellana la Vieja, Badajoz. Estoy en 2.º de DAM y cada
 ##  Idiomas
 
 - Español: nativo
-- Inglés: nivel medio-básico
+- Inglés: nivel básico
 
 ##  Contacto
 
