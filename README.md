@@ -26,34 +26,27 @@ Tengo 19 años y vivo en Orellana la Vieja, Badajoz. Estoy en 2.º de DAM y cada
 ##  Con qué trabajo
 
 ![HTML](https://img.shields.io/badge/HTML-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS](https://img.shields.io/badge/CSS-1572B6?style=for-the-badge&logo=css&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![GitHub Pages](https://img.shields.io/badge/GitHub%20Pages-222222?style=for-the-badge&logo=githubpages&logoColor=white)
 
 ##  Mis proyectos
 
 <table>
   <tr>
     <td width="50%">
-      <a href="https://github.com/jjuanma4/portfolio">
+      <a href="https://jjuanma4.github.io/portfolio/">
         <img src="https://github-readme-stats.vercel.app/api/pin/?username=jjuanma4&repo=portfolio&bg_color=1C2E2B&title_color=E8B04B&text_color=E6EDEB&icon_color=E8B04B&border_color=E8B04B" alt="Portfolio" />
       </a>
+      <br><sub><b>Portfolio de una página</b> con modo claro y oscuro · <a href="https://jjuanma4.github.io/portfolio/">Ver web</a> · <a href="https://github.com/jjuanma4/portfolio">Código</a></sub>
     </td>
     <td width="50%">
-      <a href="https://github.com/jjuanma4/Curriculum">
+      <a href="https://jjuanma4.github.io/Curriculum/">
         <img src="https://github-readme-stats.vercel.app/api/pin/?username=jjuanma4&repo=Curriculum&bg_color=1C2E2B&title_color=E8B04B&text_color=E6EDEB&icon_color=E8B04B&border_color=E8B04B" alt="Curriculum" />
       </a>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%">
-      <a href="https://github.com/jjuanma4/pmdm_clase_juanma">
-        <img src="https://github-readme-stats.vercel.app/api/pin/?username=jjuanma4&repo=pmdm_clase_juanma&bg_color=1C2E2B&title_color=E8B04B&text_color=E6EDEB&icon_color=E8B04B&border_color=E8B04B" alt="Prácticas de PMDM" />
-      </a>
-    </td>
-    <td width="50%">
-      <a href="https://github.com/jjuanma4/trabajomiguel">
-        <img src="https://github-readme-stats.vercel.app/api/pin/?username=jjuanma4&repo=trabajomiguel&bg_color=1C2E2B&title_color=E8B04B&text_color=E6EDEB&icon_color=E8B04B&border_color=E8B04B" alt="Trabajo Miguel" />
-      </a>
+      <br><sub><b>Currículum web</b> de varias páginas con CV en PDF · <a href="https://jjuanma4.github.io/Curriculum/">Ver web</a> · <a href="https://github.com/jjuanma4/Curriculum">Código</a></sub>
     </td>
   </tr>
 </table>
